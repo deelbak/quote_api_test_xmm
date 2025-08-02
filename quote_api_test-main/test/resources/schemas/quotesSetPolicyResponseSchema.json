@@ -1,0 +1,1012 @@
+{
+  "title": "quotes set-policy response schema",
+  "type": "object",
+  "properties": {
+    "success": {
+      "type": "boolean"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "number"
+        },
+        "external_id": {},
+        "product_id_1c": {
+          "type": "string"
+        },
+        "policy_number": {
+          "type": "string"
+        },
+        "policy_id_esbd": {
+          "type": "number"
+        },
+        "quote_number": {
+          "type": "number"
+        },
+        "global_id": {
+          "type": "string"
+        },
+        "bitrix_deal_id": {},
+        "insurance_type_id": {
+          "type": "number"
+        },
+        "risks": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "rvd_percent": {
+          "type": "number"
+        },
+        "agent_id_1c": {
+          "type": "number"
+        },
+        "middleman_id": {
+          "type": "number"
+        },
+        "manager_id_1c": {
+          "type": "number"
+        },
+        "user_id_1c": {
+          "type": "number"
+        },
+        "detailing_id_1c": {
+          "type": "number"
+        },
+        "sales_channel_id_1c": {
+          "type": "number"
+        },
+        "start_date": {
+          "type": "string"
+        },
+        "end_date": {
+          "type": "string"
+        },
+        "tarif_id_1c": {},
+        "premium": {
+          "type": "number"
+        },
+        "price_type": {
+          "type": "number"
+        },
+        "beneficiary": {
+          "type": "object",
+          "properties": {
+            "id": {},
+            "fio": {
+              "type": "string"
+            },
+            "iin": {
+              "type": "string"
+            },
+            "pdl": {
+              "type": "number"
+            },
+            "born": {
+              "type": "string"
+            },
+            "class": {},
+            "email": {
+              "type": "string"
+            },
+            "phone": {
+              "type": "string"
+            },
+            "sex_id": {
+              "type": "number"
+            },
+            "address": {
+              "type": "string"
+            },
+            "id_esbd": {
+              "type": "number"
+            },
+            "class_id": {},
+            "last_name": {
+              "type": "string"
+            },
+            "terrorist": {
+              "type": "number"
+            },
+            "first_name": {
+              "type": "string"
+            },
+            "middle_name": {
+              "type": "string"
+            },
+            "verify_bool": {
+              "type": "number"
+            },
+            "resident_bool": {
+              "type": "number"
+            },
+            "settlement_id": {},
+            "verify_type_id": {
+              "type": "number"
+            },
+            "document_number": {
+              "type": "string"
+            },
+            "activity_kind_id": {},
+            "document_type_id": {
+              "type": "number"
+            },
+            "document_gived_by": {
+              "type": "string"
+            },
+            "unreliable_client": {
+              "type": "number"
+            },
+            "document_gived_date": {
+              "type": "string"
+            },
+            "economics_sector_id": {},
+            "natural_person_bool": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "id",
+            "fio",
+            "iin",
+            "pdl",
+            "born",
+            "class",
+            "email",
+            "phone",
+            "sex_id",
+            "address",
+            "id_esbd",
+            "class_id",
+            "last_name",
+            "terrorist",
+            "first_name",
+            "middle_name",
+            "verify_bool",
+            "resident_bool",
+            "settlement_id",
+            "verify_type_id",
+            "document_number",
+            "activity_kind_id",
+            "document_type_id",
+            "document_gived_by",
+            "unreliable_client",
+            "document_gived_date",
+            "economics_sector_id",
+            "natural_person_bool"
+          ]
+        },
+        "options": {
+          "type": "array",
+          "items": {}
+        },
+        "payments": {
+          "type": "object",
+          "properties": {
+            "payment_type": {
+              "type": "number"
+            },
+            "payment_count": {
+              "type": "number"
+            },
+            "insurance_period": {
+              "type": "number"
+            },
+            "payment_start_date": {}
+          },
+          "required": [
+            "payment_type",
+            "payment_count",
+            "insurance_period",
+            "payment_start_date"
+          ]
+        },
+        "inspection_required": {
+          "type": "boolean"
+        },
+        "inspector_name": {},
+        "inspection_date": {},
+        "inspection_absence_reason_id": {
+          "type": "number"
+        },
+        "previous_contract_number": {},
+        "request_body": {},
+        "esbd_body": {},
+        "esbd_status": {
+          "type": "number"
+        },
+        "ones_body": {},
+        "ones_status": {
+          "type": "number"
+        },
+        "is_sent_ones": {
+          "type": "number"
+        },
+        "sent_attempts": {
+          "type": "number"
+        },
+        "ones_response": {
+          "type": "object",
+          "properties": {
+            "success": {
+              "type": "boolean"
+            },
+            "status": {
+              "type": "number"
+            },
+            "message": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "success",
+            "status",
+            "message"
+          ]
+        },
+        "status": {
+          "type": "number"
+        },
+        "is_whitelabel": {
+          "type": "number"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string"
+        },
+        "ordered_at": {
+          "type": "string"
+        },
+        "sending_quantity": {
+          "type": "number"
+        },
+        "send_sms": {
+          "type": "number"
+        },
+        "claim": {
+          "type": "number"
+        },
+        "claim_checked_at": {},
+        "client": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "number"
+            },
+            "id_esbd": {
+              "type": "number"
+            },
+            "verify_type_id": {
+              "type": "number"
+            },
+            "policy_id": {
+              "type": "number"
+            },
+            "fio": {
+              "type": "string"
+            },
+            "iin": {
+              "type": "string"
+            },
+            "address": {
+              "type": "string"
+            },
+            "email": {
+              "type": "string"
+            },
+            "last_name": {
+              "type": "string"
+            },
+            "first_name": {
+              "type": "string"
+            },
+            "middle_name": {
+              "type": "string"
+            },
+            "born": {
+              "type": "string"
+            },
+            "phone": {
+              "type": "string"
+            },
+            "document_gived_by": {
+              "type": "string"
+            },
+            "document_gived_date": {
+              "type": "string"
+            },
+            "document_number": {
+              "type": "string"
+            },
+            "document_type_id": {
+              "type": "number"
+            },
+            "natural_person_bool": {
+              "type": "number"
+            },
+            "resident_bool": {
+              "type": "number"
+            },
+            "pdl": {
+              "type": "number"
+            },
+            "created_at": {
+              "type": "string"
+            },
+            "updated_at": {
+              "type": "string"
+            },
+            "activity_kind_id": {},
+            "class": {},
+            "class_id": {},
+            "country_id": {},
+            "economics_sector_id": {},
+            "settlement_id": {},
+            "sex_id": {
+              "type": "number"
+            },
+            "terrorist": {
+              "type": "number"
+            },
+            "unreliable_client": {
+              "type": "number"
+            },
+            "verify_bool": {
+              "type": "number"
+            },
+            "fio_title": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "id_esbd",
+            "verify_type_id",
+            "policy_id",
+            "fio",
+            "iin",
+            "address",
+            "email",
+            "last_name",
+            "first_name",
+            "middle_name",
+            "born",
+            "phone",
+            "document_gived_by",
+            "document_gived_date",
+            "document_number",
+            "document_type_id",
+            "natural_person_bool",
+            "resident_bool",
+            "pdl",
+            "created_at",
+            "updated_at",
+            "activity_kind_id",
+            "class",
+            "class_id",
+            "country_id",
+            "economics_sector_id",
+            "settlement_id",
+            "sex_id",
+            "terrorist",
+            "unreliable_client",
+            "verify_bool",
+            "fio_title"
+          ]
+        },
+        "cars": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "policy_id": {
+                "type": "number"
+              },
+              "tariff_id": {
+                "type": "number"
+              },
+              "vehicle_type_id": {
+                "type": "number"
+              },
+              "transport_type_id_esbd": {},
+              "mark": {
+                "type": "string"
+              },
+              "model": {
+                "type": "string"
+              },
+              "born": {
+                "type": "number"
+              },
+              "number": {
+                "type": "string"
+              },
+              "insurance_sum": {
+                "type": "number"
+              },
+              "premium": {
+                "type": "number"
+              },
+              "tf_id_esbd": {
+                "type": "number"
+              },
+              "verify_type_id": {
+                "type": "number"
+              },
+              "color": {
+                "type": "string"
+              },
+              "engine_number": {
+                "type": ["string", "null"]
+              },
+              "engine_volume": {
+                "type": "string"
+              },
+              "created_at": {
+                "type": "string"
+              },
+              "updated_at": {
+                "type": "string"
+              },
+              "passport_date": {
+                "type": "string"
+              },
+              "passport_number": {
+                "type": "string"
+              },
+              "registration_region_id": {
+                "type": "number"
+              },
+              "vin": {
+                "type": "string"
+              },
+              "mark_id": {
+                "type": "number"
+              },
+              "model_id": {
+                "type": "number"
+              },
+              "cost": {},
+              "is_bu": {
+                "type": "number"
+              },
+              "additional_list": {},
+              "additional_sum": {},
+              "obj_id": {
+                "type": "string"
+              },
+              "tariff": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "number"
+                  },
+                  "product_code": {
+                    "type": "number"
+                  },
+                  "vehicle_type_id": {
+                    "type": "number"
+                  },
+                  "agent_commission": {
+                    "type": "number"
+                  },
+                  "tarif": {
+                    "type": "number"
+                  },
+                  "calc_tarif": {
+                    "type": "number"
+                  },
+                  "modified": {
+                    "type": "boolean"
+                  },
+                  "franchise_damage": {
+                    "type": "string"
+                  },
+                  "coef_damage": {
+                    "type": "number"
+                  },
+                  "operator_damage": {
+                    "type": "string"
+                  },
+                  "min_sum_damage": {
+                    "type": "number"
+                  },
+                  "max_sum_damage": {},
+                  "franchise_loss": {
+                    "type": "string"
+                  },
+                  "coef_loss": {
+                    "type": "number"
+                  },
+                  "operator_loss": {
+                    "type": "string"
+                  },
+                  "loss_threshold_type_id": {
+                    "type": "number"
+                  },
+                  "min_sum_loss": {
+                    "type": "number"
+                  },
+                  "max_sum_loss": {},
+                  "min_insurance_sum": {
+                    "type": "number"
+                  },
+                  "max_insurance_sum": {
+                    "type": "number"
+                  },
+                  "gai_order_limit_sum": {},
+                  "with_amortization": {
+                    "type": "number"
+                  },
+                  "amortization_type_id": {
+                    "type": "number"
+                  },
+                  "insurance_payment_condition_id": {
+                    "type": "number"
+                  },
+                  "car_year_from": {
+                    "type": "number"
+                  },
+                  "car_year_to": {
+                    "type": "number"
+                  },
+                  "country_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "deleted_at": {},
+                  "can_set_policy_today": {
+                    "type": "number"
+                  },
+                  "program_id": {},
+                  "custom": {
+                    "type": "boolean"
+                  },
+                  "creator_id": {
+                    "type": "number"
+                  },
+                  "created_at": {
+                    "type": "string"
+                  },
+                  "insurance_sums": {
+                    "type": "string"
+                  },
+                  "car_years": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "id",
+                  "product_code",
+                  "vehicle_type_id",
+                  "agent_commission",
+                  "agent_commission_id",
+                  "tarif",
+                  "calc_tarif",
+                  "modified",
+                  "franchise_damage",
+                  "coef_damage",
+                  "operator_damage",
+                  "min_sum_damage",
+                  "max_sum_damage",
+                  "franchise_loss",
+                  "coef_loss",
+                  "operator_loss",
+                  "loss_threshold_type_id",
+                  "min_sum_loss",
+                  "max_sum_loss",
+                  "min_insurance_sum",
+                  "max_insurance_sum",
+                  "gai_order_limit_sum",
+                  "with_amortization",
+                  "amortization_type_id",
+                  "insurance_payment_condition_id",
+                  "car_year_from",
+                  "car_year_to",
+                  "country_ids",
+                  "deleted_at",
+                  "can_set_policy_today",
+                  "program_id",
+                  "custom",
+                  "creator_id",
+                  "created_at",
+                  "insurance_sums",
+                  "car_years"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "policy_id",
+              "tariff_id",
+              "vehicle_type_id",
+              "transport_type_id_esbd",
+              "mark",
+              "model",
+              "born",
+              "number",
+              "insurance_sum",
+              "premium",
+              "tf_id_esbd",
+              "verify_type_id",
+              "color",
+              "engine_volume",
+              "created_at",
+              "updated_at",
+              "passport_date",
+              "passport_number",
+              "registration_region_id",
+              "vin",
+              "mark_id",
+              "model_id",
+              "cost",
+              "is_bu",
+              "additional_list",
+              "additional_sum",
+              "obj_id",
+              "tariff"
+            ]
+          }
+        },
+        "car": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "number"
+            },
+            "policy_id": {
+              "type": "number"
+            },
+            "tariff_id": {
+              "type": "number"
+            },
+            "vehicle_type_id": {
+              "type": "number"
+            },
+            "transport_type_id_esbd": {},
+            "mark": {
+              "type": "string"
+            },
+            "model": {
+              "type": "string"
+            },
+            "born": {
+              "type": "number"
+            },
+            "number": {
+              "type": "string"
+            },
+            "insurance_sum": {
+              "type": "number"
+            },
+            "premium": {
+              "type": "number"
+            },
+            "tf_id_esbd": {
+              "type": "number"
+            },
+            "verify_type_id": {
+              "type": "number"
+            },
+            "color": {
+              "type": "string"
+            },
+            "engine_number": {
+              "type": ["string", "null"]
+            },
+            "engine_volume": {
+              "type": "string"
+            },
+            "created_at": {
+              "type": "string"
+            },
+            "updated_at": {
+              "type": "string"
+            },
+            "passport_date": {
+              "type": "string"
+            },
+            "passport_number": {
+              "type": "string"
+            },
+            "registration_region_id": {
+              "type": "number"
+            },
+            "vin": {
+              "type": "string"
+            },
+            "mark_id": {
+              "type": "number"
+            },
+            "model_id": {
+              "type": "number"
+            },
+            "cost": {},
+            "is_bu": {
+              "type": "number"
+            },
+            "additional_list": {},
+            "additional_sum": {},
+            "tariff": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "number"
+                },
+                "product_code": {
+                  "type": "number"
+                },
+                "vehicle_type_id": {
+                  "type": "number"
+                },
+                "agent_commission": {
+                  "type": "number"
+                },
+                "tarif": {
+                  "type": "number"
+                },
+                "calc_tarif": {
+                  "type": "number"
+                },
+                "modified": {
+                  "type": "boolean"
+                },
+                "franchise_damage": {
+                  "type": "string"
+                },
+                "coef_damage": {
+                  "type": "number"
+                },
+                "operator_damage": {
+                  "type": "string"
+                },
+                "min_sum_damage": {
+                  "type": "number"
+                },
+                "max_sum_damage": {},
+                "franchise_loss": {
+                  "type": "string"
+                },
+                "coef_loss": {
+                  "type": "number"
+                },
+                "operator_loss": {
+                  "type": "string"
+                },
+                "loss_threshold_type_id": {
+                  "type": "number"
+                },
+                "min_sum_loss": {
+                  "type": "number"
+                },
+                "max_sum_loss": {},
+                "min_insurance_sum": {
+                  "type": "number"
+                },
+                "max_insurance_sum": {
+                  "type": "number"
+                },
+                "gai_order_limit_sum": {},
+                "with_amortization": {
+                  "type": "number"
+                },
+                "amortization_type_id": {
+                  "type": "number"
+                },
+                "insurance_payment_condition_id": {
+                  "type": "number"
+                },
+                "car_year_from": {
+                  "type": "number"
+                },
+                "car_year_to": {
+                  "type": "number"
+                },
+                "country_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "deleted_at": {},
+                "can_set_policy_today": {
+                  "type": "number"
+                },
+                "program_id": {},
+                "custom": {
+                  "type": "boolean"
+                },
+                "creator_id": {
+                  "type": "number"
+                },
+                "created_at": {
+                  "type": "string"
+                },
+                "insurance_payment_condition": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "number"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "print_title": {
+                      "type": "string"
+                    },
+                    "value_1c": {
+                      "type": "string"
+                    },
+                    "default_coefficient": {
+                      "type": "number"
+                    },
+                    "created_at": {
+                      "type": "string"
+                    },
+                    "updated_at": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "title",
+                    "print_title",
+                    "value_1c",
+                    "default_coefficient",
+                    "created_at",
+                    "updated_at"
+                  ]
+                },
+                "insurance_sums": {
+                  "type": "string"
+                },
+                "car_years": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "product_code",
+                "vehicle_type_id",
+                "agent_commission",
+                "agent_commission_id",
+                "tarif",
+                "calc_tarif",
+                "modified",
+                "franchise_damage",
+                "coef_damage",
+                "operator_damage",
+                "min_sum_damage",
+                "max_sum_damage",
+                "franchise_loss",
+                "coef_loss",
+                "operator_loss",
+                "loss_threshold_type_id",
+                "min_sum_loss",
+                "max_sum_loss",
+                "min_insurance_sum",
+                "max_insurance_sum",
+                "gai_order_limit_sum",
+                "with_amortization",
+                "amortization_type_id",
+                "insurance_payment_condition_id",
+                "car_year_from",
+                "car_year_to",
+                "country_ids",
+                "deleted_at",
+                "can_set_policy_today",
+                "program_id",
+                "custom",
+                "creator_id",
+                "created_at",
+                "insurance_payment_condition",
+                "insurance_sums",
+                "car_years"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "policy_id",
+            "tariff_id",
+            "vehicle_type_id",
+            "transport_type_id_esbd",
+            "mark",
+            "model",
+            "born",
+            "number",
+            "insurance_sum",
+            "premium",
+            "tf_id_esbd",
+            "verify_type_id",
+            "color",
+            "engine_number",
+            "engine_volume",
+            "created_at",
+            "updated_at",
+            "passport_date",
+            "passport_number",
+            "registration_region_id",
+            "vin",
+            "mark_id",
+            "model_id",
+            "cost",
+            "is_bu",
+            "additional_list",
+            "additional_sum",
+            "tariff"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "external_id",
+        "product_id_1c",
+        "policy_number",
+        "policy_id_esbd",
+        "quote_number",
+        "global_id",
+        "bitrix_deal_id",
+        "insurance_type_id",
+        "risks",
+        "rvd_percent",
+        "agent_id_1c",
+        "middleman_id",
+        "manager_id_1c",
+        "user_id_1c",
+        "detailing_id_1c",
+        "sales_channel_id_1c",
+        "start_date",
+        "end_date",
+        "tarif_id_1c",
+        "premium",
+        "price_type",
+        "beneficiary",
+        "options",
+        "payments",
+        "inspection_required",
+        "inspector_name",
+        "inspection_date",
+        "inspection_absence_reason_id",
+        "previous_contract_number",
+        "request_body",
+        "esbd_body",
+        "esbd_status",
+        "ones_body",
+        "ones_status",
+        "is_sent_ones",
+        "sent_attempts",
+        "ones_response",
+        "status",
+        "is_whitelabel",
+        "created_at",
+        "updated_at",
+        "ordered_at",
+        "sending_quantity",
+        "send_sms",
+        "claim",
+        "claim_checked_at",
+        "client",
+        "cars",
+        "car"
+      ]
+    },
+    "message": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "success",
+    "data",
+    "message"
+  ]
+}

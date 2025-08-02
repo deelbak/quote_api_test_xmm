@@ -1,0 +1,397 @@
+{
+  "title": "update request response schema",
+  "type": "object",
+  "required": [
+    "success",
+    "message",
+    "data"
+  ],
+  "properties": {
+    "success": {
+      "type": "boolean"
+    },
+    "message": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "required": [
+        "id",
+        "parent_id",
+        "version",
+        "status",
+        "intersection",
+        "affiliation",
+        "user_id",
+        "manager_id",
+        "under_id",
+        "assistance_id",
+        "id_sales",
+        "id_detailing",
+        "insurance_type_id",
+        "product_id",
+        "agent_list_type",
+        "agent_id",
+        "validity_period",
+        "agent_commission",
+        "insurance_period",
+        "insurance_period_unit",
+        "insurance_amount",
+        "insurance_amount_currency",
+        "decision_making_level",
+        "cr_lr_id",
+        "tariff",
+        "premium",
+        "franchise_info",
+        "contract_type_id",
+        "number_contract",
+        "number_quote",
+        "have_reinsurance",
+        "reinsurance_required",
+        "reinsurance_type_id",
+        "reinsurer_residence",
+        "reinsurer_rating",
+        "comment_manager",
+        "comment_under",
+        "comment_object",
+        "comment_review",
+        "return_ones",
+        "return_cancel_user_id",
+        "cause",
+        "reason_id",
+        "reason_comment",
+        "project_bonus_feature",
+        "bonus_net_income",
+        "project_bonus_full_name",
+        "project_bonus_size",
+        "project_bonus_size",
+        "manager_bonus",
+        "team_bonus",
+        "regional_bonus",
+        "bonuses",
+        "manager_bonus_max",
+        "team_bonus_max",
+        "regional_bonus_max",
+        "date_board_submit",
+        "date_board_submit_auto_update",
+        "checked_by_risk_manager",
+        "rvd_percent",
+        "requested_at",
+        "cancelled_at",
+        "updated_at",
+        "created_at"
+      ],
+      "properties": {
+        "id": {
+          "type": "number"
+        },
+        "parent_id": {
+          "type": "number"
+        },
+        "version": {
+          "type": "number"
+        },
+        "status": {
+          "type": "number"
+        },
+        "intersection": {
+          "type": "number"
+        },
+        "affiliation": {
+          "type": "number"
+        },
+        "user_id": {
+          "type": "number"
+        },
+        "manager_id": {
+          "type": "number"
+        },
+        "under_id": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "assistance_id": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "id_sales": {
+          "type": "number"
+        },
+        "id_detailing": {
+          "type": "number"
+        },
+        "insurance_type_id": {
+          "type": "number"
+        },
+        "product_id": {
+          "type": "number"
+        },
+        "agent_list_type": {
+          "type": "number"
+        },
+        "agent_id": {
+          "type": "number"
+        },
+        "agent_commission": {
+          "type": ["string", "number"]
+        },
+        "insurance_period": {
+          "type": "number"
+        },
+        "validity_period": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "insurance_period_unit": {
+          "type": "number"
+        },
+        "insurance_amount": {
+          "type": ["string", "number"]
+        },
+        "insurance_amount_currency": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "decision_making_level": {
+          "type": "number"
+        },
+        "decision_making_level_changes": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cr_lr_id": {
+          "type": "number"
+        },
+        "tariff": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "premium": {
+          "type": ["string", "number"]
+        },
+        "franchise_info": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "contract_type_id": {
+          "type": "number"
+        },
+        "number_contract": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "number_quote": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "have_reinsurance": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "reinsurance_required": {
+          "type": "number"
+        },
+        "reinsurance_type_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reinsurer_residence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reinsurer_rating": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "comment_manager": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "comment_under": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "comment_object": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "comment_review": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "return_ones": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "return_cancel_user_id": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cause": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reason_id": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reason_comment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "project_bonus_feature": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bonus_net_income": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "project_bonus_full_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "project_bonus_size": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "manager_bonus": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "team_bonus": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "regional_bonus": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "bonuses": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "manager_bonus_max": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "team_bonus_max": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "regional_bonus_max": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "date_board_submit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "date_board_submit_auto_update": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "checked_by_risk_manager": {
+          "type": "number"
+        },
+        "rvd_percent": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "requested_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cancelled_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "updated_at": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "object_count": {
+          "type": "number"
+        }
+      }
+    }
+  }
+}

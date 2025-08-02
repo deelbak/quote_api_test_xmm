@@ -1,0 +1,19 @@
+{
+  "product_id": 31,
+  "risk_ids": [
+    86,
+    87,
+    88
+  ],
+  "validity_period": 30,
+  "insurance_period": 32,
+  "insurance_group_id": 4,
+  "insurance_period_unit": 1,
+  "reinsurance_required": false,
+  "agent_commission": 5.45,
+  "rvd_percent": 30,
+  "with_loss_history": false,
+  "loss_history_comment": "",
+  "file": "",
+  "comment_under": "approved"
+}

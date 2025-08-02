@@ -1,0 +1,23 @@
+{
+    "contracts.0.amount": "CONTRACT_DS_AUTO.AMOUNT",
+    "contracts.0.clients.0.client_form": "CONTRACT_DS_AUTO.CLIENT_FORM_ID",
+    "contracts.0.clients.0.client_id_ext": "CONTRACT_DS_AUTO.CLIENT_ID",
+    "contracts.0.clients.0.verify_type_id": "CONTRACT_DS_AUTO.CLIENT_VERIFY_TYPE_ID",
+    "contracts.0.beneficiarys.0.client_id_ext": "CONTRACT_DS_AUTO.CONTRACT_BENEFIT_RECIPIENTS.CONTRACT_BENEFIT_RECIPIENT.CLIENT_ID",
+    "contracts.0.beneficiarys.0.verify_type_id": "CONTRACT_DS_AUTO.CONTRACT_BENEFIT_RECIPIENTS.CONTRACT_BENEFIT_RECIPIENT.CLIENT_VERIFY_TYPE_ID",
+    "contracts.0.policy_date": "CONTRACT_DS_AUTO.CONTRACT_DATE",
+    "contracts.0.id": "CONTRACT_DS_AUTO.CONTRACT_ID",
+    "contracts.0.esbd.0.id": "CONTRACT_DS_AUTO.CONTRACT_ID",
+    "contracts.0.num_policy": "CONTRACT_DS_AUTO.CONTRACT_NUMBER",
+    "contracts.0.date_begin": "CONTRACT_DS_AUTO.DATE_BEG",
+    "contracts.0.date_end": "CONTRACT_DS_AUTO.DATE_END",
+    "contracts.0.global_id": "CONTRACT_DS_AUTO.GLOBALID",
+    "contracts.0.esbd.0.global_id": "CONTRACT_DS_AUTO.GLOBALID",
+    "contracts.0.esbd.0.insurance_type_id": "CONTRACT_DS_AUTO.INSURANCE_TYPE_ID",
+    "contracts.0.insured_objects.0.certificate_date": "CONTRACT_DS_AUTO.INSURED_OBJECT_LIST.DS_AUTO_IO.CERT_DATE",
+    "contracts.0.insured_objects.0.certificate_nubmer": "CONTRACT_DS_AUTO.INSURED_OBJECT_LIST.DS_AUTO_IO.REG_CERTIFICATE",
+    "contracts.0.insured_objects.0.reg_number": "CONTRACT_DS_AUTO.INSURED_OBJECT_LIST.DS_AUTO_IO.REG_NUMBER",
+    "contracts.0.insured_objects.0.id_external": "CONTRACT_DS_AUTO.INSURED_OBJECT_LIST.DS_AUTO_IO.TF_ID",
+    "contracts.0.payment_schedule.0.date": "CONTRACT_DS_AUTO.PAYMENT_DATE",
+    "contracts.0.premium": "CONTRACT_DS_AUTO.PREMIUM"
+}

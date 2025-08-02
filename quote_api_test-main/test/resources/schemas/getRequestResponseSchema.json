@@ -1,0 +1,801 @@
+{
+  "title": "get request response schema",
+  "type": "object",
+  "required": [
+    "success",
+    "message",
+    "data"
+  ],
+  "properties": {
+    "success": {
+      "type": "boolean"
+    },
+    "message": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "required": [
+        "id",
+        "parent_id",
+        "version",
+        "status",
+        "intersection",
+        "affiliation",
+        "user_id",
+        "manager_id",
+        "under_id",
+        "assistance_id",
+        "id_sales",
+        "id_detailing",
+        "insurance_type_id",
+        "product_id",
+        "agent_list_type",
+        "agent_id",
+        "agent_commission",
+        "insurance_period",
+        "insurance_period_unit",
+        "validity_period",
+        "insurance_amount",
+        "insurance_amount_currency",
+        "decision_making_level",
+        "decision_making_level_changes",
+        "cr_lr_id",
+        "tariff",
+        "premium",
+        "franchise_info",
+        "contract_type_id",
+        "number_contract",
+        "number_quote",
+        "have_reinsurance",
+        "reinsurance_required",
+        "reinsurance_required",
+        "reinsurance_type_id",
+        "reinsurer_residence",
+        "reinsurer_rating",
+        "comment_manager",
+        "comment_under",
+        "comment_object",
+        "comment_review",
+        "return_ones",
+        "return_cancel_user_id",
+        "cause",
+        "reason_id",
+        "reason_comment",
+        "project_bonus_feature",
+        "bonus_net_income",
+        "project_bonus_full_name",
+        "project_bonus_size",
+        "manager_bonus",
+        "team_bonus",
+        "regional_bonus",
+        "bonuses",
+        "manager_bonus_max",
+        "team_bonus_max",
+        "regional_bonus_max",
+        "date_board_submit",
+        "date_board_submit_auto_update",
+        "checked_by_risk_manager",
+        "rvd_percent",
+        "requested_at",
+        "updated_at",
+        "created_at"
+      ],
+      "properties": {
+        "id": {
+          "type": "number"
+        },
+        "parent_id": {
+          "type": "number"
+        },
+        "version": {
+          "type": "number"
+        },
+        "status": {
+          "type": "number"
+        },
+        "intersection": {
+          "type": "number"
+        },
+        "affiliation": {
+          "type": "number"
+        },
+        "user_id": {
+          "type": "number"
+        },
+        "manager_id": {
+          "type": "number"
+        },
+        "under_id": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "assistance_id": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "id_sales": {
+          "type": "number"
+        },
+        "id_detailing": {
+          "type": "number"
+        },
+        "insurance_type_id": {
+          "type": "number"
+        },
+        "product_id": {
+          "type": "number"
+        },
+        "agent_list_type": {
+          "type": "number"
+        },
+        "agent_id": {
+          "type": "number"
+        },
+        "agent_commission": {
+          "type": ["string", "number"]
+        },
+        "insurance_period": {
+          "type": "number"
+        },
+        "insurance_period_unit": {
+          "type": "number"
+        },
+        "validity_period": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "insurance_amount": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "insurance_amount_currency": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "decision_making_level": {
+          "type": "number"
+        },
+        "decision_making_level_changes": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cr_lr_id": {
+          "type": "number"
+        },
+        "tariff": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "premium": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "franchise_info": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "contract_type_id": {
+          "type": "number"
+        },
+        "number_contract": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "number_quote": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "have_reinsurance": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "reinsurance_required": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reinsurance_type_id": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reinsurer_residence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reinsurer_rating": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "comment_manager": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "comment_under": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "comment_object": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "comment_review": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "return_ones": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "return_cancel_user_id": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cause": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reason_id": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reason_comment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "project_bonus_feature": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "bonus_net_income": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "project_bonus_full_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "project_bonus_size": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "manager_bonus": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "team_bonus": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "regional_bonus": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "bonuses": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "manager_bonus_max": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "team_bonus_max": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "regional_bonus_max": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "date_board_submit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "date_board_submit_auto_update": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "checked_by_risk_manager": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "rvd_percent": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "requested_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "updated_at": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "reinsurer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "risks": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "quote_id",
+              "risk_id"
+            ],
+            "properties": {
+              "id": {
+                "type": "integer"
+              },
+              "quote_id": {
+                "type": "integer"
+              },
+              "risk_id": {
+                "type": "integer"
+              },
+              "created_at": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "updated_at": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "documents": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "title",
+              "s3_path",
+              "created_at",
+              "updated_at"
+            ],
+            "properties": {
+              "id": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "title": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "s3_path": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "created_at": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "updated_at": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "holder": {
+          "type": "object",
+          "required": [
+            "id",
+            "quote_id",
+            "client_form_id",
+            "subject_type_id",
+            "resident_bool",
+            "iin",
+            "last_name",
+            "first_name",
+            "country_id",
+            "sex_id",
+            "document_type_id",
+            "address",
+            "phone",
+            "verify_type_id",
+            "verify_bool",
+            "created_at",
+            "updated_at"
+          ],
+          "properties": {
+            "id": {
+              "type": "number"
+            },
+            "quote_id": {
+              "type": "number"
+            },
+            "external_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "client_form_id": {
+              "type": "number"
+            },
+            "subject_type_id": {
+              "type": "number"
+            },
+            "natural_person_bool": {
+              "type": "number"
+            },
+            "resident_bool": {
+              "type": "number"
+            },
+            "pdl": {
+              "type": "number"
+            },
+            "iin": {
+              "type": "string"
+            },
+            "juridical_person_name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "last_name": {
+              "type": "string"
+            },
+            "first_name": {
+              "type": "string"
+            },
+            "middle_name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "activity_kind_id": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "economics_sector_id": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "born": {
+              "type": "string"
+            },
+            "country_id": {
+              "type": "number"
+            },
+            "sex_id": {
+              "type": "number"
+            },
+            "document_type_id": {
+              "type": "number"
+            },
+            "document_gived_by": {
+              "type": "string"
+            },
+            "document_gived_date": {
+              "type": "string"
+            },
+            "document_number": {
+              "type": "string"
+            },
+            "address": {
+              "type": "string"
+            },
+            "phone": {
+              "type": "string"
+            },
+            "email": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "terrorist": {
+              "type": "number"
+            },
+            "nat_com": {
+              "type": "number"
+            },
+            "affiliation": {
+              "type": "number"
+            },
+            "unreliable_client": {
+              "type": "number"
+            },
+            "dt_verified": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "verify_type_id": {
+              "type": "number"
+            },
+            "verify_bool": {
+              "type": "number"
+            },
+            "created_at": {
+              "type": "string"
+            },
+            "updated_at": {
+              "type": "string"
+            }
+          }
+        },
+        "beneficiary": {
+          "type": "object",
+          "required": [
+            "id",
+            "quote_id",
+            "client_form_id",
+            "subject_type_id",
+            "resident_bool",
+            "iin",
+            "juridical_person_name",
+            "address",
+            "phone",
+            "verify_type_id",
+            "verify_bool",
+            "created_at",
+            "updated_at"
+          ],
+          "properties": {
+            "id": {
+              "type": "number"
+            },
+            "quote_id": {
+              "type": "number"
+            },
+            "external_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "client_form_id": {
+              "type": "number"
+            },
+            "subject_type_id": {
+              "type": "number"
+            },
+            "natural_person_bool": {
+              "type": "number"
+            },
+            "resident_bool": {
+              "type": "number"
+            },
+            "pdl": {
+              "type": "number"
+            },
+            "iin": {
+              "type": "string"
+            },
+            "juridical_person_name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "last_name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "first_name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "middle_name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "activity_kind_id": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "economics_sector_id": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "born": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "country_id": {
+              "type": "number"
+            },
+            "sex_id": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "document_type_id": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "document_gived_by": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "document_gived_date": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "document_number": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "address": {
+              "type": "string"
+            },
+            "phone": {
+              "type": "string"
+            },
+            "email": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "terrorist": {
+              "type": "number"
+            },
+            "nat_com": {
+              "type": "number"
+            },
+            "affiliation": {
+              "type": "number"
+            },
+            "unreliable_client": {
+              "type": "number"
+            },
+            "dt_verified": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "verify_type_id": {
+              "type": "number"
+            },
+            "verify_bool": {
+              "type": "number"
+            },
+            "created_at": {
+              "type": "string"
+            },
+            "updated_at": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

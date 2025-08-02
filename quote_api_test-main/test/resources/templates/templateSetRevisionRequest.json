@@ -1,0 +1,16 @@
+{
+    "agent_commission": 55,
+    "product_id": 45,
+    "risk_ids": [186, 89],
+    "reinsurance_required": false,
+    "comment_under": "comment under",
+    "comment_object": "comment object",
+    "rvd_percent": 20,
+    "insurance_group_id": 4,
+    "validity_period": 20,
+    "insurance_period": 32,
+    "insurance_period_unit": 1,
+    "with_loss_history": false,
+    "loss_history_comment": "",
+    "file": ""
+}

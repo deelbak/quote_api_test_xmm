@@ -1,0 +1,43 @@
+{
+    "auth": {
+        "login": "api/login",
+        "testUsers": "api/auth/test-users"
+    },
+    "ones": {
+        "callMethod": "api/ones/v2/ones/call-method"
+    },
+    "TWB": {
+        "getListByName": "GetListByName?type_name=Документ&object_name=Котировки&НомерЗапроса=",
+        "getQuotationByNumber": "GetQuotationByNumber?id_quote=",
+        "startSetPolicyWaiting": "StartSetPolicyWaiting",
+        "getPolicy": "GetPolicy",
+        "setPolicy": "SetPolicy",
+        "setCancellation": "SetCancellation"
+    },
+    "ESBD": {
+        "callMethod": "api/esbd/call-method"
+    },
+    "kasko": {
+        "quotesSetPolicy": "api/kasko/quotes/set-policy"
+    },
+    "dictionary": {
+        "servers": "api/dictionary/settings/5",
+        "verifyBool": "api/dictionary/settings/verify_bool",
+        "getChannelDetails": "api/dictionary/channel-details",
+        "testClients": "api/dictionary/test-clients",
+        "testCars": "api/dictionary/test-cars"
+    },
+    "quote": {
+        "calculatePremium": "api/quote/premium",
+        "getCrLrValue": "api/quote/cr-lr",
+        "createRequest": "api/quote/requests/create",
+        "getRequest": "api/quote/requests/{id}",
+        "updateRequest": "api/quote/requests/review/{id}",
+        "uploadDocument": "api/quote/documents/upload",
+        "getDocument": "api/quote/documents/{id}",
+        "deleteDocument": "api/quote/documents/{id}/{quote_id}",
+        "setRevision": "api/quote/requests/revision/{id}",
+        "approveRequest": "api/quote/requests/approve/{id}",
+        "setToOnes": "api/quote/requests/set/{id}"
+}
+}
